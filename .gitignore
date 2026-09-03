@@ -3,4 +3,4 @@ node_modules/
 .vscode/
 control-server/.env
 control-server/*.tar.gz
-control-server/*.zip
+control-server*.zip
