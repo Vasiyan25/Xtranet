@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+.vscode/
+control-server/.env
+control-server/*.tar.gz
+control-server/*.zip
+
+# Local credentials and WireGuard private configuration
+laptop-agent/privatekey
+laptop-agent/*privatekey*
+laptop-agent/*.conf
+xtranetapp/ios/.xcode.env
