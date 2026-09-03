@@ -1,3 +1,5 @@
 node_modules/
 .expo/
 .vscode/
+control-server/.env
+control-server/*.tar.gz
